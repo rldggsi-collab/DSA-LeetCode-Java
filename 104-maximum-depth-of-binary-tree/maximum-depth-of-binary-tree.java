@@ -21,12 +21,6 @@ class Solution {
         int cl = maxDepth(root.left);
         int cr = maxDepth(root.right);
 
-        if(root.left == null){
-            return 1+cr;
-        }
-        if(root.right == null){
-            return 1+cl;
-        }
         return 1+Math.max(cl,cr);
 
     }
